@@ -5,5 +5,5 @@ Welcome to the Nadkarni Lab wiki. It is intended as a resource for:
 - journal club summaries
 
 Checklist for onboarding new members:
-* [Request] (https://acctreq.hpc.mssm.edu/) a Minerva (scientific computing environment) account
-* [Complete] (https://hipaaforms.hpc.mssm.edu/) the Minerva HIPAA form now, and annually
+* [Request](https://acctreq.hpc.mssm.edu/) a Minerva (scientific computing environment) account
+* [Complete](https://hipaaforms.hpc.mssm.edu/) the Minerva HIPAA form now, and annually
