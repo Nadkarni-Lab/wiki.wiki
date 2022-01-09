@@ -18,7 +18,7 @@ activate_this = '/hpc/users/username/www/myapp/venv/bin/activate_this.py'
 with open(activate_this) as file_:
         exec(file_.read(), dict(__file__=activate_this))
 
-# code below is from the documentation mentioned before
+# code below is pretty much boilerplate for Flask apps
 import sys
 sys.path.insert(0, "/hpc/users/sawana02/www/myapp/")  # because the app typically isn't in the virtual env
 from helloworldapp import app as application
