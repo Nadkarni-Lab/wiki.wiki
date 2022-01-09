@@ -9,10 +9,11 @@ Note that the any files and folders served by Apache need to be readable by non-
 If you want to deploy a Flask app, please review the instructions in the Minerva Web Services [documentation](https://labs.icahn.mssm.edu/minervalab/documentation/services/web-services/) to get a basic deployment functioning on your account. The Python scripts are then run as the user (not the Apache user), and can access all Minerva resources/projects/data that the user has access to. Security vulnerabilities in these programs can expose confidential or protected health information from any projects that the user is part of.
 
 If you need to use a Python virtual environment for the Flask deployment, please note it must use the same version of Python as the `mod_wsgl` module for the Apache server is linked against. Currently, this is `Python 3.8.2` which is available as an LSF module and can be installed with `module install python/3.8.2`. As of the date of writing this article, `Python 3.7.3` will be installed if the version is not mentioned. The virtual environment also has to be activated each time the app is launched by including code similar to the following:
-`
+
+```
 activate_this = '/hpc/users/username/www/myapp/venv/bin/activate_this.py'
 with open(activate_this) as file_:
         exec(file_.read(), dict(__file__=activate_this))
-`
+```
 
 (Updated 1/8/22)
