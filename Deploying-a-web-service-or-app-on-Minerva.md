@@ -1,0 +1,2 @@
+Please see Minerva Web Services [documentation](https://labs.icahn.mssm.edu/minervalab/documentation/services/web-services/).
+In its most basic form, the user creates a `~/www` directory, and its contents are automatically made available at `<username>.u.hpc.mssm.edu/`.
