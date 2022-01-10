@@ -12,6 +12,7 @@ def application(environ, start_response):
     output = output + '\n\nsys.path: ' + str(sys.path)
 
     # trying to import pytorch will fail because sys.path only contains non-existent paths
+    # this will be caught by the except block
     try:
         import torch
     except:
