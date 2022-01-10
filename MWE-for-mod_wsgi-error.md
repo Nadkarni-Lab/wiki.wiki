@@ -1,4 +1,5 @@
-`def application(environ, start_response):
+`
+def application(environ, start_response):
     import numpy
     import sys
     import os
@@ -24,4 +25,5 @@
 
     start_response(status, response_headers)
 
-    return [output.encode('UTF-8')]`
+    return [output.encode('UTF-8')]
+`
