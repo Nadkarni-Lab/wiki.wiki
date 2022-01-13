@@ -1,0 +1,1 @@
+The MIMIC III Benchmarks project code at [https://github.com/YerevaNN/mimic3-benchmarks](https://github.com/YerevaNN/mimic3-benchmarks) needs a virtual environment with Python 2.7. This provides a set of benchmark tasks which can be used to evaluate models on MIMIC III clinical data. The paper is at [https://arxiv.org/abs/1703.07771](https://arxiv.org/abs/1703.07771).
