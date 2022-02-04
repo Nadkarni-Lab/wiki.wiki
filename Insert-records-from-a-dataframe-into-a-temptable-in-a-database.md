@@ -1,0 +1,24 @@
+Create the temptable on the database. As an example:
+```
+CREATE TABLE ##temptable (col1 varchar(15))
+```
+
+Establish and setup a database connection:
+```
+import pyodbc
+conn = pyodbc.connect('DSN = CaboodleDatabase')
+cursor = conn.cursor()
+cursor.fastexecutemany = True
+```
+
+Then set up and execute the query. Assume `df` is the dataframe, and the datatypes are compatible with the columns of the temptable, so the dataframe contains a single column with strings:
+```
+sql = "INSERT INTO ##temptable (col1) VALUES (?)
+cursor.executemany(sql, list(df.itertuples(index=False, name=None)))
+cursor.commit()
+```
+
+Close the database connection:
+```
+conn.close()
+```
