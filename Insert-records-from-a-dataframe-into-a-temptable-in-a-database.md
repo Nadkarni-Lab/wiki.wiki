@@ -11,7 +11,7 @@ cursor = conn.cursor()
 cursor.fast_executemany = True
 ```
 
-Then set up and execute the query. Assume `df` is the dataframe, and the datatypes are compatible with the columns of the temptable, so the dataframe contains a single column with strings:
+Then set up and execute the query. Assume `df` is the dataframe, and the datatypes are compatible with the columns of the temptable. In this example, the dataframe contains a single column with strings:
 ```
 sql = "INSERT INTO ##temptable (col1) VALUES (?)"
 cursor.executemany(sql, list(df.itertuples(index=False, name=None)))
