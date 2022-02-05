@@ -4,7 +4,7 @@ The MIMIC III Benchmarks project by Harutyunyan _et al_ provides a set of benchm
 
 The benchmark preparation code itself is quite heavy and should ideally be run on a compute node, possibly by `ssh`-ing into an interactive LSF session in `tmux` with `bsub -P acc_<acc_name> -q interactive -n 1 -W 2:00 -R rusage[mem=3000] -Is /bin/bash`. The two hours requested should suffice. However, we suspect it is single-threaded and may not necessarily cause a problem if run on a login node.
 
-### Shell startup scripts
+### Understand how shell startup scripts work
 [Unix shell initialization](https://github.com/pyenv/pyenv/wiki/Unix-shell-initialization)
 
 [Shell startup scripts](https://blog.flowblok.id.au/2013-02/shell-startup-scripts.html)
