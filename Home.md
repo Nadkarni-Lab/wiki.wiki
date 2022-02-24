@@ -9,3 +9,6 @@ Checklist for onboarding new members; most of these links expect you to be eithe
 * Request a Minerva (scientific computing environment) account: [https://acctreq.hpc.mssm.edu/](https://acctreq.hpc.mssm.edu/)
 * Complete the Minerva HIPAA form now, and annually: [https://hipaaforms.hpc.mssm.edu/](https://hipaaforms.hpc.mssm.edu/)
 * Review links on our [Introduction to Minerva](https://github.com/Nadkarni-Lab/wiki/wiki/Introduction-to-Minerva) page
+
+
+To do: Data access to MSDW
