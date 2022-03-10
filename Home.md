@@ -1,7 +1,6 @@
 Welcome to the Nadkarni Lab wiki. It is intended as a resource for:
 - onboarding new members
 - describing quirks of our local data sources
-- documenting pipelines we commonly use
 - journal club summaries
 
 Checklist for onboarding new members; most of these links expect you to be either connected via VPN or using a computer on campus:
