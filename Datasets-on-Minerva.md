@@ -6,3 +6,4 @@
 |MIMIC-III Waveform Database Full | | mscic1/data/mimic-wfdb-full | |
 |MIMIC-III Waveform Database Matched Subset | | mscic1/data/mimic-wfdb-matched | |
 |MIMIC-III Waveform Database Old Version | | EHR_ML/MIMIC-WFDB | |
+|eICU Collaborative Research Database | 2.0 | mscic1/data/eicu-crd | https://physionet.org/content/eicu-crd/2.0/ | |
