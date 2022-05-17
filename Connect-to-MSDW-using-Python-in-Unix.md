@@ -9,7 +9,7 @@ Database=omop
 Trusted_Connection=yes
 ```
 
-You may need to load the unixODBC module: `ml unixODBC`
+~~You may need to load the unixODBC module: `ml unixODBC`~~ (seems to actually cause problems)
 
 A valid Kerberos ticket is required for authentication whenever this is used: `kinit username@MSSMCAMPUS.MSSM.EDU`
 You may need to repeat this command again every few hours because the ticket expires.
