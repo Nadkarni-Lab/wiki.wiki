@@ -18,6 +18,6 @@ Ensure the `pyodbc` module is installed in the Python environment. Test if you c
 ```
 import pyodbc
 
-conn = pyodbc.connect('DSN=msdwDatabase')   # you'll see an error message if this fails
+conn = pyodbc.connect('DSN=msdwDatabase')   # nothing if success; error message for failure
 conn.close()
 ```
