@@ -12,7 +12,7 @@ Trusted_Connection=yes
 You may need to load the unixODBC module: `ml unixODBC`
 
 A valid Kerberos ticket is required for authentication whenever this is used: `kinit username@MSSMCAMPUS.MSSM.EDU`
-You may need to execute this command again every few hours because the ticket expires.
+You may need to repeat this command again every few hours because the ticket expires.
 
 Ensure the `pyodbc` module is installed in the Python environment. Test if you can connect using IPython:
 ```
