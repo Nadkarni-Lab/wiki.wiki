@@ -1,4 +1,4 @@
-Trying to do a multi-GPU grid search for hyperparameter optimization with XGBoost by passing the argument `n_jobs=4` to `GridSearchCV` will fail because it doesn't tell XGBoost which GPU to use. This can be overcome by (roughly) subclassing `sklearn.model_selection.GridSearchCV` and modifying the `with parallel:` block as follows:
+Trying to do a multi-GPU grid search for hyperparameter optimization with XGBoost by passing the argument `n_jobs=4` to `GridSearchCV` will crash because GridSearchCV doesn't tell XGBoost which GPU to use. This can be overcome by (roughly) subclassing `sklearn.model_selection.GridSearchCV` and modifying the `with parallel:` block as follows:
 ```
 N_GPU = 4
 q = Queue(maxsize=N_GPU)
