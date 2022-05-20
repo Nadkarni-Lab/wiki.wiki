@@ -15,7 +15,7 @@ def runner(estimator, *args, **kwargs):
 Finally, three more changes are needed:
 1. add argument `backend='threading'` to the call to `Parallel()`,
 2. replace `delayed(_fit_and_score)` with `delayed(runner)`, and
-3. add necessary imports
+3. add the necessary imports
 
 Limitations:
 * the number of GPUs is hardcoded.
