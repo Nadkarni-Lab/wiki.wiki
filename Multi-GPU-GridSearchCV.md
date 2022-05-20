@@ -19,5 +19,5 @@ Finally, three more changes are needed:
 
 Limitations:
 * the number of GPUs is hardcoded.
-* this will likely crash if all four GPUs are exclusively available.
+* this will likely crash if all four GPUs aren't exclusively available.
 * works with the `threading` backend for `joblib` but is not expected to work with the default `loky` because the state of the queue may not be shared between processes.
