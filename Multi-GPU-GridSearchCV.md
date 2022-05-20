@@ -8,10 +8,16 @@ for i in range(N_GPU):
 def runner(estimator, *args, **kwargs):
     gpu_id = q.get()
     estimator.set_params(gpu_id=gpu_id)
-    ret_val = fit_and_score(estimator, *args, **kwargs)
+    ret_val = _fit_and_score(estimator, *args, **kwargs)
     q.put(gpu_id)
     return ret_val
 ```
-Finally, two more changes are needed:
-1. add argument `backend='threading'` to the call to `Parallel()`, and
-1. replace `delayed(_fit_and_score)` with `delayed(runner)`.
+Finally, three more changes are needed:
+1. add argument `backend='threading'` to the call to `Parallel()`,
+2. replace `delayed(_fit_and_score)` with `delayed(runner)`, and
+3. add necessary imports
+
+Limitations:
+* the number of GPUs is hardcoded.
+* this will likely crash if all four GPUs are exclusively available.
+* works with the `threading` backend for `joblib` but is not expected to work with the default `loky` because the state of the queue may not be shared between processes.
