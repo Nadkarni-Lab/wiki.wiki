@@ -6,7 +6,7 @@ From login node:
 From a compute node:
 1. Ensure `.odbc.ini`, `odbcinst.ini` and `testsql.py` are in place (contents described below).
 1. Load UnixODBC and MS ODBC Driver: `ml unixODBC msodbcsql17`
-2. Ensure a Conda environment with `krb5` and `pyodbc` packages is active.
+2. Ensure a Conda environment with `krb5` and `pyodbc` packages is active. Alternatively, there are instructions below on how to build `krb5` from source (without Conda) and install it via `modulefiles`.
 3. Point `unixODBC` to the right driver config file:
 ```
 unset ODBCINSTINI
