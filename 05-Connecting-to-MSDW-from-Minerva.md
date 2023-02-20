@@ -59,3 +59,38 @@ while row:
 print('success')
 cnxn.close()
 ```
+
+
+***
+
+
+Building somewhere and installing `krb5` from source:
+1. Build and install in `work` folder:
+```
+git clone https://github.com/krb5/krb5.git
+cd krb5/src
+autoreconf --verbose
+./configure --prefix=/
+make
+make install DESTDIR=/sc/arion/work/<username>/krb5
+```
+2. Create a modulefile `/hpc/users/<username>/modulefiles/krb5/custom.lua`:
+```
+whatis("Version: custom")
+
+local krb5_home = "/sc/arion/work/<username>/krb5"
+
+prepend_path( "PATH", pathJoin( krb5_home, "bin"))
+prepend_path( "LD_LIBRARY_PATH", pathJoin( krb5_home, "lib"))
+prepend_path( "INCLUDE", pathJoin( krb5_home, "include"))
+prepend_path( "MANPATH", pathJoin( krb5_home, "share/man"))
+```
+and a `/hpc/users/<username>/modulefiles/krb5/.modulerc`
+
+```
+#%Module1.0
+
+module-version krb5/custom default
+```
+3. Add `module use -a $HOME/modulefiles` to `$HOME/bash_profile`.
+4. `ml krb5/custom`
