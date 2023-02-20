@@ -5,7 +5,7 @@ From login node:
 
 From a compute node:
 1. Load UnixODBC and MS ODBC Driver: `ml unixODBC msodbcsql17`
-2. Ensure a Conda environment with `krb5` and `pyodbc` packages is active
+2. Ensure a Conda environment with `krb5` and `pyodbc` packages is active.
 ```
 unset ODBCINSTINI
 export ODBCSYSINI=/hpc/packages/minerva-centos7/msodbcsql17/17.6.1.1-1/opt/microsoft/msodbcsql17/etc
@@ -20,7 +20,7 @@ KRB5_CONFIG=/hpc/users/sawana02/krb5.conf ./testsql.py msdw2-mssql-prd.msnyuheal
 ***
 
 
-`odbc.ini` should be in the home folder:
+`.odbc.ini` should be in the home folder:
 ```
 [MSDWDSN]
 Driver=ODBC Driver 17 for SQL Server # (for login node)
