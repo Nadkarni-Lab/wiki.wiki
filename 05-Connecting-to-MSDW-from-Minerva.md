@@ -4,28 +4,35 @@ From login node:
 3. From within a Python environment which has `pyodbc`, try `python testsql.py`. If successful, it should print the version number of SQL Server which hosts MSDW.
 
 From a compute node:
+1. Ensure `.odbc.ini`, `odbcinst.ini` and `testsql.py` are in place (contents described below).
 1. Load UnixODBC and MS ODBC Driver: `ml unixODBC msodbcsql17`
 2. Ensure a Conda environment with `krb5` and `pyodbc` packages is active.
 3. Point `unixODBC` to the right driver config file:
 ```
 unset ODBCINSTINI
-export ODBCSYSINI=/hpc/packages/minerva-centos7/msodbcsql17/17.6.1.1-1/opt/microsoft/msodbcsql17/etc
+export ODBCSYSINI=$HOME
 ```
 4. Obtain authentication token: `KRB5_CONFIG=/hpc/users/<username>/krb5.conf KRB5_TRACE=/dev/stdout kinit <username>@MSSMCAMPUS.MSSM.EDU`
 5. Test:
 ```
-KRB5_CONFIG=/hpc/users/sawana02/krb5.conf ./testsql.py msdw2-mssql-prd.msnyuhealth.org omop
+KRB5_CONFIG=/hpc/users/sawana02/krb5.conf python testsql.py
 ```
 
 
 ***
 
+`odbcinst.ini` should be in `$HOME`:
+```
+[ODBC Driver 17 for SQL Server]
+Description=Microsoft ODBC Driver 17 for SQL Server
+Driver=/hpc/packages/minerva-centos7/msodbcsql17/17.6.1.1-1/opt/microsoft/msodbcsql17/lib64/libmsodbcsql-17.6.so.1.1
+```
 
-`.odbc.ini` should be in the home folder:
+
+`.odbc.ini` should be in `$HOME`:
 ```
 [MSDWDSN]
-Driver=ODBC Driver 17 for SQL Server # (for login node)
-#Driver=Microsoft ODBC Driver 17 for SQL Server # (for compute node)
+Driver=ODBC Driver 17 for SQL Server
 Description=Connect to MSDW2 instance
 Trace=No
 Server=msdw2-mssql-prd.msnyuhealth.org
