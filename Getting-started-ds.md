@@ -1,4 +1,4 @@
-(Note: needs to be updated)
+(Note: this list is a work in progress)
 
 These resources are meant for people looking to break into data science without a computer science background, particularly those interested in healthcare research. This is a compilation of some of the best resources we’ve found over the past two years. It is far from comprehensive, and we welcome additions.
 
