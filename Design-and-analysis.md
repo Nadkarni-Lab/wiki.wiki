@@ -6,7 +6,7 @@ The baseline prevalence of xxx is 1 in 500, and yet we only have 200 pts diagnos
 The Framework: 
 1. Can the machine learning model give you an answer that will change your clinical management in a clear, obvious, and easy to agree upon way? Would an Odds Ratio of 5 be good enough? 
 If model flags patient as positive, easy next step = echo/MRI and then clear impact if patient has disease as needs therapeutic management 
-Prevalence is 0.2% x Odds Ratio of 5.0 = PPV of 1% 
+Prevalence is 0.\2% x Odds Ratio of 5.\0 = PPV of 1% 
     - Post-test probability calculator 
     - Would you send 100 people for an echo to find one HOCM patient?  
     - Well is there a subset population where the prevalence is higher? 
