@@ -1,13 +1,16 @@
 Welcome to the Nadkarni Lab wiki. It is intended as a resource for:
 - onboarding new members
-- describing quirks of our local data sources
-- journal club summaries
+- describing quirks of our infrastructure
 
-Checklist for onboarding new members; most of these links expect you to be either connected via VPN or using a computer on campus:
-* You must already know your login name; it is usually of the format `{upto 5 characters of last name}{first initial}{two digits}`. So a person named Mark Cline may have login name `clinem02`.
-* Request a Minerva (scientific computing environment) account: [https://acctreq.hpc.mssm.edu/](https://acctreq.hpc.mssm.edu/)
-* Complete the Minerva HIPAA form now, and annually: [https://hipaaforms.hpc.mssm.edu/](https://hipaaforms.hpc.mssm.edu/)
-* Review links on our [Introduction to Minerva](https://github.com/Nadkarni-Lab/wiki/wiki/Introduction-to-Minerva) page
+Resources for onboarding new members:
+* [Onboarding steps](https://github.com/Nadkarni-Lab/wiki/wiki/Onboarding)
+* [Lab pods](https://github.com/Nadkarni-Lab/wiki/wiki/Pods)
+* [Good ML study ideas and analysis plans](https://github.com/Nadkarni-Lab/wiki/wiki/Design-and-analysis)
+* [HPC system etiquette](https://github.com/Nadkarni-Lab/wiki/wiki/HPC-etiquette)
+* [Coding best practices](https://github.com/Nadkarni-Lab/wiki/wiki/Coding-best-practices)
+* [Presenting your work](https://github.com/Nadkarni-Lab/wiki/wiki/Presenting-your-work)
+* [Writing a manuscript](https://github.com/Nadkarni-Lab/wiki/wiki/Writing-manuscript)
+* [Getting Started: data science in healthcare](https://github.com/Nadkarni-Lab/wiki/wiki/Getting-started-ds)
+* [Funding sources](https://github.com/Nadkarni-Lab/wiki/wiki/Funding-sources)
 
-
-To do: Data access to MSDW
+More resources in the sidebar to the right.
