@@ -1,5 +1,7 @@
 Communicating your work clearly, enthusiastically, and often, is key to success. Speaking in your lab or pod meeting will allow you to practice presenting and get feedback from colleagues. Speaking and presenting posters at conferences will bring your work to a wide audience of peers (and your future reviewers, editors, and bosses!) Disseminating our work to patients and patient advocates is vital for our mission.
 
+**Reproducibility of analyses:** All data and code for results submitted for publication, presented outside the lab meetings, or submitted to preprint servers should be preserved indefinitely. If more work will continue on a project, all code/data needed to reproduce the previous results should be archived to preserve its integrity.
+
 Here are a few pointers about how to present your work:
 
 ### In Lab Meetings.

@@ -1,4 +1,8 @@
-Congratulations, you're ready to write a manuscript! Here are some formatting steps to take to make the process smooth & straightforward. This applies only to scientific manuscripts (ie, not Theses, Reviews, etc). 
+Congratulations, you're ready to write a manuscript!
+
+**Reproducibility of analyses:** All data and code for results submitted for publication, presented outside the lab meetings, or submitted to preprint servers should be preserved indefinitely. If more work will continue on a project, all code/data needed to reproduce the previous results should be archived to preserve its integrity.
+
+Here are some formatting steps to take to make the process smooth & straightforward. This applies only to scientific manuscripts (ie, not Theses, Reviews, etc). 
 
 ### Organization of manuscript
 All our manuscripts (ie, where any of the lab are first author) are written in Microsoft Word; certain conferences may be an exception.
