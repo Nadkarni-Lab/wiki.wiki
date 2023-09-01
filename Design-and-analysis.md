@@ -13,14 +13,14 @@ Prevalence is 0.2% x Odds Ratio of 5.0 = PPV of 1%
     - Is the PPV good enough when you account for prevalence? 
     - Is there another, larger bucket of disease (like just severe LVH)?  
     - Numerator and Denominator both matter 
-2.Do you have high dimensional data (unstructured notes, imaging, genetics, or complex time-series high volume tabular data) that are being underutilized and can help you decide?  
+2. Do you have high dimensional data (unstructured notes, imaging, genetics, or complex time-series high volume tabular data) that are being underutilized and can help you decide?  
     - ECG/CXRs/CT  
-3.Do you have labels (gold standard answers to the question you care about)? 
+3. Do you have labels (gold standard answers to the question you care about)? 
     - There are a lot of people with ECG/CXR/CT scan and also have echo  
-4.Do we have lots of positive cases?  
+4. Do we have lots of positive cases?  
     - Rough rule of thumb = 1000 unique positive cases  
     - Historic data can help, but make sure trends haven't changed  
-5.Would you trust the algorithm?  
+5. Would you trust the algorithm?  
     - Low risk makes it easy 
     - Sending someone for an echo is relatively low risk  
     - High risk can work to provide a frame of reference 
