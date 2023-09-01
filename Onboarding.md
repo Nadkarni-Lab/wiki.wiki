@@ -11,11 +11,11 @@
 - **2FA and remote access:** 2-factor authentication (2FA) is required to access most systems remotely, and for some even on campus. First, the manager must create a request for this in a system called SailPoint, and then the initial registration for 2FA can be done (a) yourself from most computers on-campus, or (b) by calling IT Help Desk from off-campus.
 
 - **Ethics training:** For research and ethics compliance training, we use the CITI Program. Go to [https://www.citiprogram.org](ttps://www.citiprogram.org). Click Register → Find 'Icahn School of Medicine at Mount Sinai (SSO)' in Select Your Organizational Affiliation → 'I agree' checkboxes → 'Log in...' → Use Mount Sinai credentials to log in → Click your name on the top right → Profiles → Institutional Profiles → click 'Edit Profile' next to Icahn School of Medicine at Mount Sinai → ensure email address is the correct Mount Sinai email address, Employee Number should be your LIFE Number mentioned above, Department = Internal Medicine unless advised otherwise, and choose whatever Role best fits your job → Update. Then please complete the following modules, and save each certificate as a PDF, because they will be needed for one of the tasks below.
-o	Investigators/Research Staff
-o	Good Clinical Practice
-o	Data Security and HIPAA
-o	Data Security and HIPAA - Research Update
-o	Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
+Investigators/Research Staff
+    - Good Clinical Practice
+    - Data Security and HIPAA
+    - Data Security and HIPAA - Research Update
+    - Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
 
 - **Sinai Central:** A legacy system from which some information is still pulled to populate other systems. We must ensure your 'Preferred Email' address is correct. You can log in at [https://sinaicentral.mountsinai.org](https://sinaicentral.mountsinai.org). Then click the '+' icon at the top left → Personal Profile → Sinai1 Profile. Ensure your @mountsinai.org, @mssm.edu or @icahn.mssm.edu email address is set as 'Preferred'. This is necessary for the next step. If your work email address doesn't appear, click on 'Contact Info' on the left, add it and then set that as the 'Preferred' email address.
 
