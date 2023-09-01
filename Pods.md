@@ -1,4 +1,4 @@
-The lab being a large group, is divided into smaller units called pods. All members rotating through the lab for more than a few weeks will be assigned to a pod. Pods are expected to meet regularly and attendance is expected of all members of the lab. 
+The lab being a large group, is divided into smaller units called pods. All members rotating through the lab for more than a few weeks will be assigned to a pod. Pods are expected to meet regularly and attendance is expected of all members of the lab. Speaking in your lab or pod meeting will allow you to practice presenting and get feedback from colleagues.
 
 The pods are currently as follows:
 - **Pod 1:** Led by Akhil and DJ Apakama
