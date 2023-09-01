@@ -1,3 +1,4 @@
+### The Five Question Framework to Determine if You Have a Good AI/ML Idea 
 Courtesy of Pierre Elias
 
 Example Question:
@@ -27,3 +28,18 @@ Prevalence is 0.2% x Odds Ratio of 5.0 = PPV of 1%
     - Example: Donor call is hard and you turn down lots of hearts because they’re not perfect. Could you tell me how good a match this heart is for this patient, and based off historic data how likely am I to see a better heart for this pt in next 2 weeks? 
     - Think about machine learning about being a decision making aid 
     - Output doesn’t have to be binary (can give you output that says 20% risk, etc) 
+
+### Planning an analysis
+We start new projects by devising an analysis plan. Depending on your role within the lab, and the type of project, you may do this alone, in lab meeting, or in a one-on-one with Dr. Nadkarni.
+The Analysis Plan will take shape something like this:
+1. What questions do I want to answer? What is the motivation for these questions?
+2. What data will I need to answer these questions? Can I use available software, or might I need to develop a new algorithm?
+3. Devise a simple pilot experiment or proof-of-concept study.
+4. Think about the steps required to answer your questions. Have a one-sentence plan for each stage of the analysis. 
+5. Think about how you will test for significance/evaluate the model BEFORE you run a test.
+6. Think about what you will do if each step works or doesn’t work. What follow-up analyses could you try if something fails? What secondary analyses might be exciting if something works?
+7. Plan out a rough timeline. This should be as realistic as possible, not as optimistic as possible. Factor in time for analyses to fail. 
+8. Schedule a lab meeting presentation slot to describe your analysis plan to everyone. 
+9. Type up a one-page analysis plan. Save it to the project onedrive. Discuss it with Dr. Nadkarni at your next one-on-one. 
+
+Congratulations, you can start work on your new idea!
