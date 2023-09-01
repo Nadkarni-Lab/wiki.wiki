@@ -7,4 +7,4 @@ Analyses should include log files where possible.
 
 3. File naming. Keep your file names consistent and easy to understand. Try to include information, while still allowing your files to be used in for-loops and other automated processes if necessary.
 
-4. Reproducibility of analyses: All data and code for results submitted for publication, presented outside the lab meetings, or submitted to preprint servers should be preserved indefinitely. If more work will continue on a project, all code/data needed to reproduce the previous results should be archived to preserve its integrity.
+4. **Reproducibility of analyses:** All data and code for results submitted for publication, presented outside the lab meetings, or submitted to preprint servers should be preserved indefinitely. If more work will continue on a project, all code/data needed to reproduce the previous results should be archived to preserve its integrity.
