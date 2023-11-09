@@ -33,6 +33,8 @@ Tmux allows processes (including Jupyter notebook) to continue on the server eve
 https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html
 
 **Intermediate**
+- edX/HarvardX - CS50's Introduction to Artificial Intelligence with Python
+https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python
 - Coursera- Introduction to Data Science in Python
 Includes introduction to pandas
 https://www.coursera.org/learn/python-data-analysis?specialization=data-science-python
@@ -98,7 +100,7 @@ In addition to Python and Machine Learning, it may be helpful to learn R and bio
 Weekly newsletter on new ML in medicine papers 
 http://doctorpenguin.com/newsletters
 - Make your own PubMed digest
-You can make your own weekly pubmed lit search if you make a pubmed account and go to Saved Search Settings. I have mine sent to me every sunday. Here’s the search profile I use for cardiology/radiology-based ML papers
+You can make your own weekly pubmed lit search if you make a pubmed account and go to Saved Search Settings. I have mine sent to me every sunday. Here’s the search profile Dr Nadkarni uses for cardiology/radiology-based ML papers
 > (("artificial intelligence"[MeSH Terms] OR ("artificial"[All Fields] AND "intelligence"[All Fields]) OR "artificial intelligence"[All Fields]) OR ("deep learning"[MeSH Terms] OR ("deep"[All Fields] AND "learning"[All Fields]) OR "deep learning"[All Fields])) AND (("cardiology"[MeSH Terms] OR "cardiology"[All Fields]) OR ("echocardiography"[MeSH Terms] OR "echocardiography"[All Fields]) OR ("radionuclide imaging"[MeSH Terms] OR ("radionuclide"[All Fields] AND "imaging"[All Fields]) OR "radionuclide imaging"[All Fields] OR ("nuclear"[All Fields] AND "medicine"[All Fields]) OR "nuclear medicine"[All Fields] OR "nuclear medicine"[MeSH Terms] OR ("nuclear"[All Fields] AND "medicine"[All Fields])) OR (("heart"[MeSH Terms] OR "heart"[All Fields] OR "cardiac"[All Fields]) AND ("tomography, x-ray computed"[MeSH Terms] OR ("tomography"[All Fields] AND "x-ray"[All Fields] AND "computed"[All Fields]) OR "x-ray computed tomography"[All Fields] OR ("computed"[All Fields] AND "tomography"[All Fields]) OR "computed tomography"[All Fields])) OR (("heart"[MeSH Terms] OR "heart"[All Fields] OR "cardiac"[All Fields]) AND ("magnetic resonance spectroscopy"[MeSH Terms] OR ("magnetic"[All Fields] AND "resonance"[All Fields] AND "spectroscopy"[All Fields]) OR "magnetic resonance spectroscopy"[All Fields] OR ("magnetic"[All Fields] AND "resonance"[All Fields]) OR "magnetic resonance"[All Fields])))
 - MIT Annual Deep Learning State of the Art
 Great one hour review of deep learning advances done every year by Lex Fridman who also has a good podcast.
