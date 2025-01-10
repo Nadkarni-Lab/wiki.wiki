@@ -67,6 +67,11 @@ msnyuhealth.org = MSNYUHEALTH.ORG
  }
 ```
 
+Indicate to applications that you want to use the above file:
+```
+export KRB5_CONFIG=$HOME/krb5.conf
+```
+
 Create a DSN definition in `$HOME/.odbc.ini`:
 ```
 [msdwDatabase]
