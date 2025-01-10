@@ -72,6 +72,11 @@ Indicate to applications that you want to use the above file. Consider adding th
 export KRB5_CONFIG=$HOME/krb5.conf
 ```
 
+Also need OpenSSL. Consider adding to your `$HOME/bash_profile` as well:
+```
+ml openssl
+```
+
 Create a DSN definition in `$HOME/.odbc.ini`:
 ```
 [msdwDatabase]
