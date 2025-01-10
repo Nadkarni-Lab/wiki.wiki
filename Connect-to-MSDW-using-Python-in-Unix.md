@@ -67,7 +67,7 @@ msnyuhealth.org = MSNYUHEALTH.ORG
  }
 ```
 
-Indicate to applications that you want to use the above file:
+Indicate to applications that you want to use the above file. Consider adding this line to your `$HOME/bash_profile` if you want this to persist between logins:
 ```
 export KRB5_CONFIG=$HOME/krb5.conf
 ```
