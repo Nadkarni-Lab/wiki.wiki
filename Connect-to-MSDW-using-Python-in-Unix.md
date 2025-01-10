@@ -1,4 +1,4 @@
-Kerberos is not configured properly. Create your own '$HOME/krb5.conf' file:
+Kerberos is not configured properly. Create your own `$HOME/krb5.conf` file:
 ```[logging]
  default = FILE:/var/log/krb5libs.log
  kdc = FILE:/var/log/krb5kdc.log
