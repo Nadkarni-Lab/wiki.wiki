@@ -88,7 +88,9 @@ Database=omop
 Trusted_Connection=yes
 ```
 
-A valid Kerberos ticket is required for authentication whenever this is used: `kinit username@MSSMCAMPUS.MSSM.EDU`
+Ensure the `krb5` package is installed in your conda environment. If it isn't in the `defaults` channel, use the `conda-forge` channel.
+
+A valid Kerberos ticket is required for authentication: `kinit username@MSSMCAMPUS.MSSM.EDU`
 You may need to repeat this command again every few hours because the ticket expires.
 
 Ensure the `pyodbc` module is installed in the Python environment. Test if you can connect using IPython:
