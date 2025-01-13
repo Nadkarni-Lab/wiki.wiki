@@ -83,7 +83,7 @@ Create a DSN definition in `$HOME/.odbc.ini`:
 Driver=/hpc/packages/minerva-centos7/msodbcsql17/17.6.1.1-1/opt/microsoft/msodbcsql17/lib64/libmsodbcsql-17.6.so.1.1
 Description=Connect to MSDW2 instance
 Trace=No
-Server=MSDW_PRD.msnyuhealth.org
+Server=MSDW_PRD.mountsinai.org
 Database=omop
 Trusted_Connection=yes
 ```
