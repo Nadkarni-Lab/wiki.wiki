@@ -33,6 +33,13 @@ Investigators/Research Staff
 
 - **Compliant storage of PHI:** A Mount Sinai issued computer, Mount Sinai’s work OneDrive, Outlook and HPC’s Minerva system are the only systems where sensitive data (Protected Health Information (PHI) or confidential information) can be stored or transmitted. Personal computers or personal cloud subscriptions should not be used to store sensitive data. If you are accessing Mount Sinai’s remote desktop setup from a personal computer, please ensure sensitive data remains on the remote desktop, and is not stored on your personal computer. Any personal computer used for work should have encrypted storage and strong passwords.
 
+## Getting Started with AIMS Lab:
+
+- **Acknowledgement of Lab Membership:** Please reach out to Sarah Duffy (Program Coordinator) to introduce yourselves as a new member of the lab and the length of your inclusion (on-rotation student/fellow, visiting scientist/fellow, collaborating on a project, permanent member of the lab - student/staff/faculty). In addition please fill out this Lab Members Form [https://docs.google.com/spreadsheets/d/1T-9aScCfwLUrCiknXAoO83Be_zqL-4z3rzVffzPBEHo/edit?gid=0#gid=0]  (https://docs.google.com/spreadsheets/d/1T-9aScCfwLUrCiknXAoO83Be_zqL-4z3rzVffzPBEHo/edit?gid=0#gid=0)
+
+- **Access to digital suite of tools:** The Lab has a subscription to a handful of digital software tools for visualization. Please reach out to Sarah Duffy or Pushkala Jayaraman if you need access to Adobe Creative Cloud or Biorender. 
+
+
 ## Employee benefits (for informational purposes only):
 
 - **Applicability:** The information about benefits below applies only to those employed by Mount Sinai, working a minimum number of hours per week and not covered by a union contract. The information here is unofficial and may be out of date.
