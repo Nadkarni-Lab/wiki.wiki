@@ -16,5 +16,6 @@ Resources for onboarding new members:
 
 
 Learn what current lab members are dabbling in:
-* [AIMS Lab members presentations and Journal Clubs] (https://github.com/Nadkarni-Lab/wiki/wiki/AIMS-Lab-Presentations-(Lab-meeting-presentation-and-Journal-Clubs)) 
-More resources in the sidebar to the right.
+* [__AIMS Lab members presentations and Journal Clubs__](https://github.com/Nadkarni-Lab/wiki/wiki/AIMS-Lab-Presentations)
+ 
+_More resources in the sidebar to the right._
