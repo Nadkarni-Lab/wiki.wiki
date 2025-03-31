@@ -14,4 +14,7 @@ Resources for onboarding new members:
 * [Funding sources](https://github.com/Nadkarni-Lab/wiki/wiki/Funding-sources)
 * [Miscellaneous resources - to be organized](https://github.com/Nadkarni-Lab/wiki/wiki/Miscellaneous-resources)
 
+
+Learn what current lab members are dabbling in:
+* [AIMS Lab members presentations and Journal Clubs] (https://github.com/Nadkarni-Lab/wiki/wiki/AIMS-Lab-Presentations-(Lab-meeting-presentation-and-Journal-Clubs)) 
 More resources in the sidebar to the right.
