@@ -5,6 +5,7 @@ Communicating your work clearly, enthusiastically, and often, is key to success.
 Here are a few pointers about how to present your work:
 
 ### In Lab Meetings.
+[_See AIMS Lab Presentation schedule here:_](https://github.com/Nadkarni-Lab/wiki/wiki/AIMS-Lab-Presentations)
 Plan to speak for about 40 minutes. That means you need about 35 easy slides.
 Our lab meetings are chatty, so expect to be interrupted often. Lots of questions mean that people are interested in your work and want to understand and help you. 
 Also note that lab meetings include lots of different types of researchers: data scientists, analysts, clinicians, medical students, graduate students, postdoctoral students, high school research placement students, wet lab biologists, tenured professors. It's impossible to tailor your talk to everyone, but we should all be able to understand the goals, motivations, and analytical steps.
