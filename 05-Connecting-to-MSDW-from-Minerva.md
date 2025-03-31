@@ -104,3 +104,5 @@ module-version krb5/custom default
 
 
 [Connecting to MSDW from DataGrip](https://github.com/Nadkarni-Lab/wiki/wiki/07-Configure-DataGrip-to-access-MSDW)
+
+[Connecting to MSDW using Pythin/Unix](https://github.com/Nadkarni-Lab/wiki/wiki/Connect-to-MSDW-using-Python-in-Unix)
