@@ -1,8 +1,8 @@
-Welcome to the Nadkarni Lab wiki. It is intended as a resource for:
+# Welcome to the Nadkarni Lab wiki. It is intended as a resource for:
 - onboarding new members
 - describing quirks of our infrastructure
 
-Resources for onboarding new members:
+## Resources for onboarding new members:
 * [Onboarding steps](https://github.com/Nadkarni-Lab/wiki/wiki/Onboarding-steps)
 * [Lab pods](https://github.com/Nadkarni-Lab/wiki/wiki/Pods)
 * [Good ML study ideas and analysis plans](https://github.com/Nadkarni-Lab/wiki/wiki/Design-and-analysis)
@@ -15,7 +15,7 @@ Resources for onboarding new members:
 * [Miscellaneous resources - to be organized](https://github.com/Nadkarni-Lab/wiki/wiki/Miscellaneous-resources)
 
 
-Learn what current lab members are dabbling in:
+## Learn what current lab members are dabbling in:
 * [__AIMS Lab members presentations and Journal Clubs__](https://github.com/Nadkarni-Lab/wiki/wiki/AIMS-Lab-Presentations)
  
-_More resources in the sidebar to the right._
+### _More resources in the sidebar to the right._
