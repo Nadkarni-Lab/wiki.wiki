@@ -101,3 +101,6 @@ module-version krb5/custom default
 ```
 3. Add `module use -a $HOME/modulefiles` to `$HOME/bash_profile`.
 4. `ml krb5/custom`
+
+
+[Connecting to MSDW from DataGrip](https://github.com/Nadkarni-Lab/wiki/wiki/07-Configure-DataGrip-to-access-MSDW)
