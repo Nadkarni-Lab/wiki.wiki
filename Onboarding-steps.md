@@ -4,7 +4,7 @@
 
 - **Mandatory corporate training:** Mandatory corporate educational courses are done in a system called PEAK. New employee orientation will be in PEAK, at least in part, and you will be asked to complete certain 'Modules' in that system, depending on your role.
 
-- **ID badge:** On-site employees should pick up their Mount Sinai ID card from security by showing state ID or passport. If a remote employee happens to visit on-site, arrangements can be made for them to obtain their ID card on arrival, by sending an email to deborah.tarulli@mssm.edu (if hired through D3M) or stacy.paris@mssm.edu (if hired through CBIPM).
+- **ID badge:** On-site employees should pick up their Mount Sinai ID card from security by showing state ID or passport. If a remote employee happens to visit on-site, arrangements can be made for them to obtain their ID card on arrival, by sending an email to Deborah Tarulli: deborah.tarulli@mssm.edu (if hired through D3M) or Lewis Lo: lewis.lo@mssm.edu (if hired through CBIPM) or contact AIHH.
 
 - **Work email:** IT will send instructions to access work email account, which also serve as login credentials for several Sinai systems.
 
@@ -27,7 +27,7 @@ Investigators/Research Staff
 
 - **Project Access:** Resources on Minerva are allocated to 'projects'. We use two projects: EHR_ML and mscic1. Contact Ashwin.Sawant@mountsinai.org for access to the EHR_ML project as soon as you get access to Minerva (above).
 
-- **Get added to Umbrella IRB Protocol:** Access to mscic1 requires that you get added to an IRB protocol. Contact alanna.gomez@mssm.edu for this step. It may take up to 8 weeks. 
+- **Get added to Umbrella IRB Protocol:** Access to mscic1 requires that you get added to an IRB protocol. Contact Rachel Weisman (rachelle.weisman@mssm.edu) or kerry.meyers@mssm.edu for this step. (_Please note: this process may take up to 10 days_). 
 
 - **Access to data:** In most cases, Pooja.Gownivaripally@mountsinai.org will be the point of contact for obtaining the requisite dataset. Check with your Principal Investigator (PI) prior to requesting or accessing data, to ensure any regulatory requirements are met. If your role requires direct database access, please contact Ashwin.Sawant@mountsinai.org as soon as your addition to the Umbrella IRB Protocol is completed. Read more about the Mount Sinai Data Warehouse at [https://labs.icahn.mssm.edu/msdw/](https://labs.icahn.mssm.edu/msdw/).
 
